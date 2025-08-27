@@ -1,0 +1,5 @@
+# ninja log v7
+0	10929	1755707730099180192	/home/jwg/FoundationPoseROS2/FoundationPose/bundlesdf/mycuda/build/temp.linux-x86_64-cpython-310/bindings.o	ffb054493e66a88
+0	32051	1755707730099180192	/home/jwg/FoundationPoseROS2/FoundationPose/bundlesdf/mycuda/build/temp.linux-x86_64-cpython-310/common.o	c7cfb2ee54fe3c9d
+2	10995	1755707762404660261	/home/jwg/FoundationPoseROS2/FoundationPose/bundlesdf/mycuda/build/temp.linux-x86_64-cpython-310/home/jwg/FoundationPoseROS2/FoundationPose/bundlesdf/mycuda/torch_ngp_grid_encoder/bindings.o	bc8370f5ce81b990
+3	54836	1755707762405660364	/home/jwg/FoundationPoseROS2/FoundationPose/bundlesdf/mycuda/build/temp.linux-x86_64-cpython-310/home/jwg/FoundationPoseROS2/FoundationPose/bundlesdf/mycuda/torch_ngp_grid_encoder/gridencoder.o	985d2eccfe2c5d6f

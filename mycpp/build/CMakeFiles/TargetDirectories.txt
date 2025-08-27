@@ -1,0 +1,3 @@
+/home/jwg/FoundationPoseROS2/FoundationPose/mycpp/build/CMakeFiles/mycpp.dir
+/home/jwg/FoundationPoseROS2/FoundationPose/mycpp/build/CMakeFiles/edit_cache.dir
+/home/jwg/FoundationPoseROS2/FoundationPose/mycpp/build/CMakeFiles/rebuild_cache.dir
